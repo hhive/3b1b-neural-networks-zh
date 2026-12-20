@@ -1,0 +1,85 @@
+{
+  "by_extension": {
+    "(none)": {
+      "bytes": 11358,
+      "files": 1
+    },
+    ".css": {
+      "bytes": 65781,
+      "files": 3
+    },
+    ".jpeg": {
+      "bytes": 106456,
+      "files": 1
+    },
+    ".jpg": {
+      "bytes": 71654554,
+      "files": 240
+    },
+    ".js": {
+      "bytes": 2275113,
+      "files": 1
+    },
+    ".mp4": {
+      "bytes": 14421820,
+      "files": 11
+    },
+    ".png": {
+      "bytes": 1331137,
+      "files": 3
+    },
+    ".svg": {
+      "bytes": 310738,
+      "files": 4
+    },
+    ".woff2": {
+      "bytes": 238928,
+      "files": 10
+    }
+  },
+  "css_dropped_rules": [],
+  "errors": [],
+  "math_commands": {
+    "Delta": 3,
+    "begin": 4,
+    "cdots": 2,
+    "downarrow": 6,
+    "end": 4,
+    "eta": 2,
+    "frac": 54,
+    "infty": 5,
+    "left": 11,
+    "longrightarrow": 5,
+    "nabla": 5,
+    "partial": 106,
+    "prime": 2,
+    "quad": 10,
+    "right": 11,
+    "sigma": 8,
+    "sqrt": 1,
+    "sum": 3,
+    "text": 1,
+    "textcolor": 163,
+    "times": 1,
+    "underbrace": 1,
+    "uparrow": 6,
+    "vdots": 2,
+    "vec": 22
+  },
+  "math_environments": {
+    "align*": 2,
+    "array": 2
+  },
+  "stats": {
+    "bytes": 90415885,
+    "cache_hits": 274,
+    "errors": 0,
+    "files": 274,
+    "mapped_urls": 274,
+    "math_nodes": 155,
+    "references": 326,
+    "srcset_candidates": 0,
+    "unique_requested_urls": 274
+  },
+  "thumbnail_fallbacks": {}
+}

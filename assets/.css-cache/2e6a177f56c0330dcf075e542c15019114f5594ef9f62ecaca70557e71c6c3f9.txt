@@ -1,0 +1,2 @@
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+mjx-container{max-width:100%;color:var(--color-black,oklch(0% 0 240));overflow-x:auto}mjx-container[display=true]{align-self:center}mjx-container svg{overflow:hidden!important}mjx-help{clip-path:inset(50%);white-space:nowrap;border-width:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}p:has(mjx-container){text-box:initial}
