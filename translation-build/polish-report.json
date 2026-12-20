@@ -1,0 +1,59 @@
+{
+  "neural-networks": {
+    "changed_nodes": 1,
+    "glossed": 0,
+    "hits": {
+      "replace:包裹在矩阵乘积中": 1
+    }
+  },
+  "gradient-descent": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "neural-network-analysis": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "backpropagation": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "backpropagation-calculus": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "mini-llm": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "gpt": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "attention": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "mlp": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "cross-entropy": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  },
+  "diffusion-models": {
+    "changed_nodes": 0,
+    "glossed": 0,
+    "hits": {}
+  }
+}

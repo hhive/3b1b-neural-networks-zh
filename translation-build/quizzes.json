@@ -1,0 +1,240 @@
+{
+  "questions": {
+    "neural-networks": [
+      {
+        "answer": 2,
+        "en": {
+          "question": "Suppose a neuron in the second layer has weights as indicated above. Rank the four images (A, B, C, and D) based on how much they would activate that neuron:",
+          "choices": ["A &gt; B &gt; C &gt; D", "B &gt; D &gt; A &gt; C", "B &gt; D &gt; C &gt; A", "D &gt; C &gt; B &gt; A"],
+          "explanation": "B gives the highest activation because it only activates the neurons with positive weights. C gives the lowest activation because it is the exact inverse of B. A has a weighted sum of zero because all the input neurons are off, but D has a positive activation because it activates 24 positive weights but only 16 negative weights."
+        },
+        "zh": {
+          "question": "假设第二层中的神经元带有上图所示的权重。请根据四幅图像（A、B、C、D）激活该神经元的程度对它们排序：",
+          "choices": ["A &gt; B &gt; C &gt; D", "B &gt; D &gt; A &gt; C", "B &gt; D &gt; C &gt; A", "D &gt; C &gt; B &gt; A"],
+          "explanation": "B 的激活值最高，因为它只激活了权重为正的神经元。C 的激活值最低，因为它恰好与 B 相反。A 的加权和为零，因为所有输入神经元都没有点亮；而 D 的激活值为正，因为它激活了 24 个正权重，却只激活了 16 个负权重。"
+        }
+      },
+      {
+        "answer": 3,
+        "en": {
+          "question": "\\(\\sigma(-1000)\\) is closest to which of the following values?",
+          "choices": ["\\(-\\infty\\)", "\\(-1\\)", "\\(0\\)", "\\(1\\)"],
+          "explanation": null
+        },
+        "zh": {
+          "question": "\\(\\sigma(-1000)\\) 最接近下列哪个值？",
+          "choices": ["\\(-\\infty\\)", "\\(-1\\)", "\\(0\\)", "\\(1\\)"],
+          "explanation": null
+        }
+      }
+    ],
+    "gradient-descent": [
+      {
+        "answer": 4,
+        "en": {
+          "question": "Suppose the network is shown an image of a 4. Rank the costs associated with each of the possible outputs shown above.",
+          "choices": ["B &gt; A &gt; C &gt; D", "B &gt; C &gt; A &gt; D", "D &gt; A &gt; C &gt; B", "D &gt; C &gt; A &gt; B"],
+          "explanation": "<p>B has the lowest cost because it is the ideal output, and D has the highest cost because it is the worst possible output.</p><p>A has a relatively small cost because nine of the ten output values are perfect, and only the output neuron corresponding to the digit 4 is wrong. C has a much higher cost than A because <em>all</em> of its output neurons are wrong, seemingly by quite a lot.</p>"
+        },
+        "zh": {
+          "question": "假设向网络输入一张数字 4 的图像。请对上图所示的每种可能输出按代价从高到低排序：",
+          "choices": ["B &gt; A &gt; C &gt; D", "B &gt; C &gt; A &gt; D", "D &gt; A &gt; C &gt; B", "D &gt; C &gt; A &gt; B"],
+          "explanation": "<p>B 的代价最低，因为它是理想输出；D 的代价最高，因为它是最糟糕的可能输出。</p><p>A 的代价相对较小，因为十个输出值中有九个是完美的，只有对应数字 4 的输出神经元错了。C 的代价比 A 高得多，因为它的<em>所有</em>输出神经元都错了，而且似乎错得相当离谱。</p>"
+        }
+      }
+    ],
+    "backpropagation": [
+      {
+        "answer": 2,
+        "en": {
+          "question": "Since we want to increase the activation of the digit-2 output neuron we've been discussing, how should its associated bias be adjusted? What about the biases associated with all the other output neurons for this training example?",
+          "choices": [
+            "<strong>Increase</strong> the bias associated with the digit-2 neuron and <strong>increase</strong> the biases associated with all the other neurons.",
+            "<strong>Increase</strong> the bias associated with the digit-2 neuron and <strong>decrease</strong> the biases associated with all the other neurons.",
+            "<strong>Decrease</strong> the bias associated with the digit-2 neuron and <strong>increase</strong> the biases associated with all the other neurons.",
+            "<strong>Decrease</strong> the bias associated with the digit-2 neuron and <strong>decrease</strong> the biases associated with all the other neurons."
+          ],
+          "explanation": "<p>The bias associated with the digit-2 neuron should be increased, because that will cause the activation of the digit-2 neuron to increase. All the other output activations should be decreased, which requires decreasing their associated biases.</p><p>These changes will give a more accurate prediction with a lower cost for this particular training example.</p>"
+        },
+        "zh": {
+          "question": "既然我们想提高前面讨论过的数字 2 输出神经元的激活值，那么应该怎样调整它的偏置？对于这个训练样本，所有其他输出神经元的偏置又该如何调整？",
+          "choices": [
+            "<strong>增大</strong>数字 2 输出神经元的偏置，同时<strong>增大</strong>所有其他输出神经元的偏置。",
+            "<strong>增大</strong>数字 2 输出神经元的偏置，同时<strong>减小</strong>所有其他输出神经元的偏置。",
+            "<strong>减小</strong>数字 2 输出神经元的偏置，同时<strong>增大</strong>所有其他输出神经元的偏置。",
+            "<strong>减小</strong>数字 2 输出神经元的偏置，同时<strong>减小</strong>所有其他输出神经元的偏置。"
+          ],
+          "explanation": "<p>应该增大数字 2 输出神经元的偏置，因为这样会使该神经元的激活值升高。所有其他输出神经元的激活值都应该降低，这需要减小它们各自的偏置。</p><p>对于这个训练样本，这些调整会让预测更准确、代价更低。</p>"
+        }
+      }
+    ],
+    "gpt": [
+      {
+        "answer": 2,
+        "en": {
+          "question": "The model parameters are commonly referred to as...",
+          "choices": ["Tensors", "Weights", "Non-Linear Functions"],
+          "explanation": "<p>The model parameters are almost always referred to as weights, as the only way models interact with the data being processed is through weighted sums.</p>"
+        },
+        "zh": {
+          "question": "模型参数通常被称为什么？",
+          "choices": ["张量", "权重", "非线性函数"],
+          "explanation": "<p>模型参数几乎总是被称为权重，因为模型处理数据时唯一的方式就是做加权求和。</p>"
+        }
+      },
+      {
+        "answer": 3,
+        "en": {
+          "question": "In a vector space representing meanings, which of the following would you expect to be closest to the vector Embedding(Cat) - Embedding(Meow) + Embedding(Bark)",
+          "choices": ["Embedding(Tree)", "Embedding(Sound)", "Embedding(Dog)"],
+          "explanation": "<p>In this vector space, Embedding(Cat) - Embedding(Meow) represents a sort of sound direction. The animal that most commonly makes the bark sound is dog.</p>"
+        },
+        "zh": {
+          "question": "在表示语义的向量空间中，下面哪个向量最接近 Embedding(Cat) - Embedding(Meow) + Embedding(Bark)？",
+          "choices": ["Embedding(Tree)（树）", "Embedding(Sound)（声音）", "Embedding(Dog)（狗）"],
+          "explanation": "<p>在这个向量空间中，Embedding(Cat) - Embedding(Meow) 表示某种“声音方向”。最常发出“汪汪”声的动物是狗。</p>"
+        }
+      },
+      {
+        "answer": 1,
+        "en": {
+          "question": "If the model has a predefined vocabulary of 32,000 tokens and the dimension of the embedding matrix dimension is 10,000, the unembedding matrix has:",
+          "choices": ["32,000 rows", "320,000,000 tokens", "10,000 rows"],
+          "explanation": "<p>Since the dimension the embedding matrix exists in is 10,000, the embedding matrix must have 10,000 rows. Then the embedding matrix must have 32,000 columns, one for each token.</p><p>The unembedding matrix is similar to the embedding matrix, but the dimensions of the rows and columns are swapped, giving 32,000 rows and 10,000 columns.</p>"
+        },
+        "zh": {
+          "question": "如果模型的预定义词表包含 32,000 个词元，嵌入矩阵的维度是 10,000，那么反嵌入矩阵有：",
+          "choices": ["32,000 行", "320,000,000 个词元", "10,000 行"],
+          "explanation": "<p>由于嵌入矩阵所处的维度是 10,000，嵌入矩阵必须有 10,000 行；同时它必须有 32,000 列，每个词元对应一列。</p><p>反嵌入矩阵与嵌入矩阵类似，但行数和列数互换，因此它有 32,000 行、10,000 列。</p>"
+        }
+      }
+    ],
+    "attention": [
+      {
+        "answer": 3,
+        "en": {
+          "question": "Recap Question: What do we call the high-dimensional vector each token is associated with in the first step in a transformer?",
+          "choices": ["Token", "Weight", "Embedding"],
+          "explanation": "<p>The first step in a transformer is to associate each token with a high-dimensional vector, which we call its embedding.</p>"
+        },
+        "zh": {
+          "question": "回顾题：在 Transformer 的第一步中，每个词元所关联的高维向量叫什么？",
+          "choices": ["词元", "权重", "嵌入"],
+          "explanation": "<p>Transformer 的第一步是把每个词元与一个高维向量关联起来，我们把这个向量称为该词元的嵌入（embedding）。</p>"
+        }
+      },
+      {
+        "answer": 2,
+        "en": {
+          "question": "Conceptually, the key vectors act as potential ____ to the query vectors.",
+          "choices": ["Questions", "Answers", "Nouns"],
+          "explanation": "<p>Conceptually, we want to think of these keys as potential answers to the queries.</p>"
+        },
+        "zh": {
+          "question": "从概念上说，键向量充当查询向量的潜在 ____。",
+          "choices": ["问题", "答案", "名词"],
+          "explanation": "<p>从概念上说，我们应该把这些键看作查询的可能答案。</p>"
+        }
+      },
+      {
+        "answer": 3,
+        "en": {
+          "question": "Based on the image, how much weight does the word <em>blue</em> hold relevant to the word <em>creature</em>?",
+          "choices": ["0.00", "0.42", "0.58"],
+          "explanation": "<p>In the image, the word on the left, blue, holds a weight of 0.58 of relevance to the word on the top, creature.</p>"
+        },
+        "zh": {
+          "question": "根据图像，单词 <em>blue</em> 相对于单词 <em>creature</em> 的权重是多少？",
+          "choices": ["0.00", "0.42", "0.58"],
+          "explanation": "<p>图中左侧的单词 blue 相对于上方的单词 creature，权重为 0.58。</p>"
+        }
+      },
+      {
+        "answer": 1,
+        "en": {
+          "question": "The masking process is done to prevent ___ tokens from influencing ___ tokens.",
+          "choices": ["later, earlier", "noun, adjective", "earlier, later", "adjective, noun"],
+          "explanation": "<p>The masking process is done to prevent later tokens from influencing earlier tokens, as the later tokens could give away the word that comes next.</p>"
+        },
+        "zh": {
+          "question": "掩码过程是为了防止 ___ 词元影响 ___ 词元。",
+          "choices": ["靠后、靠前", "名词、形容词", "靠前、靠后", "形容词、名词"],
+          "explanation": "<p>掩码过程是为了防止靠后的词元影响靠前的词元，因为靠后的词元可能会提前泄露下一个词。</p>"
+        }
+      }
+    ],
+    "mlp": [
+      {
+        "answer": 3,
+        "en": {
+          "question": "Unlike the attention mechanism, the vectors passing through the MLP ____",
+          "choices": ["Exchange information with each other.", "Encode information.", "Are not influenced by the other vectors."],
+          "explanation": "<p>Vectors that pass through the MLP go through the operation in parallel, and they do not communicate and exchange information with each other.</p>"
+        },
+        "zh": {
+          "question": "与注意力机制不同，穿过 MLP 的各个向量 ____。",
+          "choices": ["会互相交换信息。", "会对信息进行编码。", "不受其他向量的影响。"],
+          "explanation": "<p>穿过 MLP 的向量是并行处理的，它们彼此之间不会交流或交换信息。</p>"
+        }
+      },
+      {
+        "answer": 1,
+        "en": {
+          "question": "Using the GPT-3 numbers, how many parameters does the ReLU function require?",
+          "choices": ["0", "1", "12,288", "49,152"],
+          "explanation": "<p>The ReLU does not use any parameters. It acts the same regardless of how the network has been trained.</p>"
+        },
+        "zh": {
+          "question": "按 GPT-3 的参数规模，ReLU 函数需要多少个参数？",
+          "choices": ["0", "1", "12,288", "49,152"],
+          "explanation": "<p>ReLU 不使用任何参数。无论网络怎样训练，它的行为都完全相同。</p>"
+        }
+      },
+      {
+        "answer": 2,
+        "en": {
+          "question": "How does the concept of superposition help large language models like GPT-3 store and process more features than the number of dimensions in their vector space?",
+          "choices": [
+            "By leveraging exact perpendicular directions to minimize noise in the vector space.",
+            "By utilizing nearly perpendicular directions, which exponentially increase the number of features that can be stored.",
+            "By reducing the dimensionality of the vector space to make computations more efficient.",
+            "By assigning each feature to a single neuron, ensuring clear and independent representation."
+          ],
+          "explanation": "<p>In general, a consequence of something known as the Johnson-Lindenstrauss lemma is that the number of vectors that can be crammed into a space that are nearly perpendicular grows exponentially with the number of dimensions.</p>"
+        },
+        "zh": {
+          "question": "叠加（superposition）这一概念如何帮助像 GPT-3 这样的大语言模型，存储和处理比其向量空间维数更多的特征？",
+          "choices": [
+            "利用完全垂直的方向，把向量空间中的噪声降到最低。",
+            "利用接近垂直的方向，使可存储的特征数量随维数指数增长。",
+            "降低向量空间的维数，让计算更高效。",
+            "把每个特征分配给单个神经元，确保表示清晰且彼此独立。"
+          ],
+          "explanation": "<p>一般来说，Johnson-Lindenstrauss 引理的一个推论是：能够塞进同一个空间、且彼此接近垂直的向量数量，会随维数呈指数增长。</p>"
+        }
+      }
+    ]
+  },
+  "free": {
+    "neural-networks": {
+      "placeholder": {
+        "en": "Pause and ponder for a few moments. Use this box as a notepad for ideas.",
+        "zh": "先停下来想一想。可以把这里当作草稿纸，随手记下思路。"
+      },
+      "answer": {
+        "en": "<p>It's having trouble deciding whether the input image is a 4 or a 9.</p>",
+        "zh": "<p>它正拿不准输入图像到底是 4 还是 9。</p>"
+      }
+    },
+    "backpropagation-calculus": {
+      "placeholder": {
+        "en": "Pause and ponder for a few moments. Use this box as a notepad for ideas.",
+        "zh": "先停下来想一想。可以把这里当作草稿纸，随手记下思路。"
+      },
+      "answer": {
+        "en": "<div class=\"local-math local-display\">\\[\\frac{\\textcolor{red}{\\partial C_0}}{\\textcolor{blue}{\\partial w^{(L-1)}}} = \\frac{\\textcolor{green}{\\partial z^{(L-1)}}}{\\textcolor{blue}{\\partial w^{(L-1)}}} \\frac{\\partial a^{(L-1)}}{\\textcolor{green}{\\partial z^{(L-1)}}} \\frac{\\textcolor{green}{\\partial z^{(L)}}}{\\partial a^{(L-1)}} \\frac{\\partial a^{(L)}}{\\textcolor{green}{\\partial z^{(L)}}} \\frac{\\textcolor{red}{\\partial C_0}}{\\partial a^{(L)}}\\]</div><p>These are the derivatives that trace a path through the tree connecting \\(\\textcolor{blue}{w^{(L-1)}}\\) to \\(\\textcolor{red}{C_0}\\). (It's okay if you wrote yours in a different order; we're just multiplying them all together.)</p>",
+        "zh": "<div class=\"local-math local-display\">\\[\\frac{\\textcolor{red}{\\partial C_0}}{\\textcolor{blue}{\\partial w^{(L-1)}}} = \\frac{\\textcolor{green}{\\partial z^{(L-1)}}}{\\textcolor{blue}{\\partial w^{(L-1)}}} \\frac{\\partial a^{(L-1)}}{\\textcolor{green}{\\partial z^{(L-1)}}} \\frac{\\textcolor{green}{\\partial z^{(L)}}}{\\partial a^{(L-1)}} \\frac{\\partial a^{(L)}}{\\textcolor{green}{\\partial z^{(L)}}} \\frac{\\textcolor{red}{\\partial C_0}}{\\partial a^{(L)}}\\]</div><p>这些偏导数沿着树中连接 \\(\\textcolor{blue}{w^{(L-1)}}\\) 到 \\(\\textcolor{red}{C_0}\\) 的路径依次相乘。（顺序不同也没关系，反正最后都是把它们乘在一起。）</p>"
+      }
+    }
+  }
+}

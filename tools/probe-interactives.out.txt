@@ -1,0 +1,683 @@
+
+### neural-networks 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Chapter 1 But what is a Neural Network? An o"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Browser-only interactive The program above can identify hand"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "The Structure of a Neural Network This lesson is all about m"
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Why Use Layers? You'll notice how in these drawings each neu"
+  },
+  {
+   "i": 4,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "How Information Passes Between Layers With this as a general"
+  },
+  {
+   "i": 5,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "More Compact Notation The actual function to get one neuron'"
+  },
+  {
+   "i": 6,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "The Network Is Just a Function Earlier I said to think of th"
+  },
+  {
+   "i": 7,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Next Lesson Gradient descent, how neural networks learn"
+  },
+  {
+   "i": 8,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### gradient-descent 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Chapter 2 Gradient descent, how neural netwo"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "In the last lesson we explored the structure of a neural net"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Recap From Last Time As a reminder, our goal is to recognize"
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "How the Network Learns What makes machine learning different"
+  },
+  {
+   "i": 4,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson But what is a Neural Network? Next Lesson An"
+  },
+  {
+   "i": 5,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### neural-network-analysis 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [
+  {
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "vb": "0 0 640 480",
+   "txt": ""
+  },
+  {
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "vb": "0 0 640 480",
+   "txt": ""
+  }
+ ],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Chapter 3 Analyzing our neural network 2017年"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 1,
+   "reactp5": 0,
+   "text": "In the last post, we learned about how training a neural net"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Analyzing the Network The network we've developed, with two "
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 1,
+   "reactp5": 0,
+   "text": "What Are These Layers Doing? This was our prediction for the"
+  },
+  {
+   "i": 4,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Gradient descent, how neural networks learn "
+  }
+ ]
+}
+
+### backpropagation 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Chapter 4 Backpropagation, intuitively An ov"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Here we tackle backpropagation, the core algorithm behind ho"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Quick Recap We've been looking at the classic example of rec"
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "What is Backpropagation? Remember, the negative gradient of "
+  },
+  {
+   "i": 4,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Changing the Bias Changing the bias associated with a neuron"
+  },
+  {
+   "i": 5,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Changing the Weights How should the weights be adjusted? Not"
+  },
+  {
+   "i": 6,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Repeating for All Training Examples Everything we just stepp"
+  },
+  {
+   "i": 7,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Stochastic Gradient Descent In practice, it takes computers "
+  },
+  {
+   "i": 8,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Conclusion With that, every line of code that would go into "
+  },
+  {
+   "i": 9,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Analyzing our neural network Next Lesson Bac"
+  },
+  {
+   "i": 10,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### backpropagation-calculus 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Chapter 5 Backpropagation calculus The math "
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "The hard assumption here is that you've read the previous pa"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Calculating the Gradient with Backpropagation Let's start wi"
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "More Complicated Networks So that's how you get the relevant"
+  },
+  {
+   "i": 4,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Conclusion So pat yourself on the back! If this all makes se"
+  },
+  {
+   "i": 5,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Additional Resources This marks the end of our series togeth"
+  },
+  {
+   "i": 6,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Backpropagation, intuitively Next Lesson Lar"
+  },
+  {
+   "i": 7,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### mini-llm 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Large Language Models explained briefly A li"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Imagine you happen across a short movie script that describe"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "What is an LLM? A large language model(LLM) is a sophisticat"
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "How does an LLM predict the next word? Models learn how to m"
+  },
+  {
+   "i": 4,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Transformers The very first step inside a transformer, and m"
+  },
+  {
+   "i": 5,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "More Resources If, after this lesson, you're curious about m"
+  },
+  {
+   "i": 6,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Backpropagation calculus Next Lesson Transfo"
+  }
+ ]
+}
+
+### gpt 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Transformers, the tech behind LLMs | Deep Le"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "What is a GPT model? Formally speaking, a GPT is a Generativ"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Premise of Deep Learning Machine learning, broadly speaking,"
+  },
+  {
+   "i": 3,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Embedding With all that as a foundation, let's dig into the "
+  },
+  {
+   "i": 4,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Unembedding We'll go into the details of the Attention Block"
+  },
+  {
+   "i": 5,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Unembedding Matrix This process involves two steps. The firs"
+  },
+  {
+   "i": 6,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Softmax For the last lesson of this chapter, we will go over"
+  },
+  {
+   "i": 7,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Large Language Models explained briefly Next"
+  },
+  {
+   "i": 8,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### attention 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Attention in transformers, step-by-step | De"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "In the last chapter, you and I started to step through the i"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Attention Many people find the attention mechanism confusing"
+  },
+  {
+   "i": 3,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Transformers, the tech behind LLMs | Deep Le"
+  },
+  {
+   "i": 4,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### mlp 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks How might LLMs store facts | Deep Learning C"
+  },
+  {
+   "i": 1,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "If you feed a large language model the phrase \"Michael Jorda"
+  },
+  {
+   "i": 2,
+   "cls": "",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Where are facts in LLMs stored? In December of 2023, a few r"
+  },
+  {
+   "i": 3,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Attention in transformers, step-by-step | De"
+  },
+  {
+   "i": 4,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}
+
+### cross-entropy 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks Cross-entropy: Compression ratios as loss fu"
+  },
+  {
+   "i": 1,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson How might LLMs store facts | Deep Learning C"
+  }
+ ]
+}
+
+### diffusion-models 
+ {
+ "canvas": [],
+ "reactp5": [],
+ "svgBlack": [],
+ "ints": [],
+ "sections": [
+  {
+   "i": 0,
+   "cls": "items-center bg-theme/15 width-lg",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Neural Networks But how do AI images and videos actually wor"
+  },
+  {
+   "i": 1,
+   "cls": "grid grid-cols-3 gap-8 max-sm:grid-cols-1 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Previous Lesson Cross-entropy: Compression ratios as loss fu"
+  },
+  {
+   "i": 2,
+   "cls": "bg-secondary/10 print:hidden",
+   "canvas": 0,
+   "svgBlack": 0,
+   "reactp5": 0,
+   "text": "Thanks Special thanks to those below for supporting this les"
+  }
+ ]
+}

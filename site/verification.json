@@ -1,0 +1,138 @@
+{
+  "neural-networks": {
+    "title": "什么是神经网络？",
+    "title_en": "But what is a Neural Network?",
+    "images": 33,
+    "animations": 6,
+    "formulas": 17,
+    "quizzes": 2,
+    "free": 1,
+    "zh_blocks": 161,
+    "en_blocks": 161,
+    "missing": []
+  },
+  "gradient-descent": {
+    "title": "梯度下降：神经网络如何学习",
+    "title_en": "Gradient descent, how neural networks learn",
+    "images": 29,
+    "animations": 2,
+    "formulas": 9,
+    "quizzes": 1,
+    "free": 0,
+    "zh_blocks": 114,
+    "en_blocks": 114,
+    "missing": []
+  },
+  "neural-network-analysis": {
+    "title": "分析我们的神经网络",
+    "title_en": "Analyzing our neural network",
+    "images": 10,
+    "animations": 0,
+    "formulas": 0,
+    "quizzes": 0,
+    "free": 0,
+    "zh_blocks": 47,
+    "en_blocks": 47,
+    "missing": []
+  },
+  "backpropagation": {
+    "title": "直观理解反向传播",
+    "title_en": "Backpropagation, intuitively",
+    "images": 28,
+    "animations": 1,
+    "formulas": 0,
+    "quizzes": 1,
+    "free": 0,
+    "zh_blocks": 112,
+    "en_blocks": 112,
+    "missing": []
+  },
+  "backpropagation-calculus": {
+    "title": "反向传播的微积分",
+    "title_en": "Backpropagation calculus",
+    "images": 20,
+    "animations": 2,
+    "formulas": 167,
+    "quizzes": 0,
+    "free": 1,
+    "zh_blocks": 134,
+    "en_blocks": 134,
+    "missing": []
+  },
+  "mini-llm": {
+    "title": "大语言模型简明入门",
+    "title_en": "Large Language Models explained briefly",
+    "images": 25,
+    "animations": 0,
+    "formulas": 0,
+    "quizzes": 0,
+    "free": 0,
+    "zh_blocks": 66,
+    "en_blocks": 66,
+    "missing": []
+  },
+  "gpt": {
+    "title": "Transformer：大语言模型背后的技术",
+    "title_en": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+    "images": 27,
+    "animations": 0,
+    "formulas": 4,
+    "quizzes": 3,
+    "free": 0,
+    "zh_blocks": 110,
+    "en_blocks": 110,
+    "missing": []
+  },
+  "attention": {
+    "title": "逐步理解 Transformer 的注意力",
+    "title_en": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+    "images": 61,
+    "animations": 0,
+    "formulas": 64,
+    "quizzes": 4,
+    "free": 0,
+    "zh_blocks": 203,
+    "en_blocks": 203,
+    "missing": []
+  },
+  "mlp": {
+    "title": "大语言模型可能如何存储事实？",
+    "title_en": "How might LLMs store facts | Deep Learning Chapter 7",
+    "images": 49,
+    "animations": 0,
+    "formulas": 36,
+    "quizzes": 3,
+    "free": 0,
+    "zh_blocks": 157,
+    "en_blocks": 157,
+    "missing": []
+  },
+  "cross-entropy": {
+    "title": "交叉熵：为何用压缩所需的比特数衡量损失？",
+    "title_en": "Cross-entropy: Compression ratios as loss functions | Compression & Intelligence, part 2",
+    "images": 5,
+    "animations": 0,
+    "formulas": 0,
+    "quizzes": 0,
+    "free": 0,
+    "zh_blocks": 17,
+    "en_blocks": 17,
+    "missing": []
+  },
+  "diffusion-models": {
+    "title": "AI 图像和视频究竟怎样生成？",
+    "title_en": "But how do AI images and videos actually work? | Guest video by Welch Labs",
+    "images": 3,
+    "animations": 0,
+    "formulas": 0,
+    "quizzes": 0,
+    "free": 0,
+    "zh_blocks": 15,
+    "en_blocks": 15,
+    "missing": []
+  },
+  "index": {
+    "title": "神经网络 / Neural Networks",
+    "pages": 11
+  }
+}

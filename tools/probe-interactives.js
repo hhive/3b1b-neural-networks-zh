@@ -1,0 +1,7 @@
+const { chromium } = require('C:/Users/jax/AppData/Roaming/npm/node_modules/playwright');
+(async()=>{const b=await chromium.launch({headless:true}); const p=await b.newPage({viewport:{width:1440,height:1000}});
+const slugs=['neural-networks','gradient-descent','neural-network-analysis','backpropagation','backpropagation-calculus','mini-llm','gpt','attention','mlp','cross-entropy','diffusion-models'];
+for(const slug of slugs){await p.goto('https://www.3blue1brown.com/lessons/'+slug,{waitUntil:'domcontentloaded',timeout:60000}); await p.waitForTimeout(1800);
+const x=await p.evaluate(()=>{const pick=(el)=>({tag:el.tagName,cls:String(el.className).slice(0,160),vb:el.getAttribute('viewBox')||'',txt:(el.innerText||'').replace(/\s+/g,' ').slice(0,80)});const c=[...document.querySelectorAll('main canvas')];const rp=[...document.querySelectorAll('main .react-p5')];const bs=[...document.querySelectorAll('main svg.bg-black')];const ints=[...document.querySelectorAll('main [class*=interactive],main [class*=Interactive]')];const sections=[...document.querySelectorAll('main.striped > section')].map((s,i)=>({i,cls:s.className.slice(0,80),canvas:s.querySelectorAll('canvas').length,svgBlack:s.querySelectorAll('svg.bg-black').length,reactp5:s.querySelectorAll('.react-p5').length,text:(s.innerText||'').replace(/\s+/g,' ').slice(0,60)})); return {canvas:c.map(pick),reactp5:rp.map(pick),svgBlack:bs.map(pick),ints:ints.map(pick),sections};});
+console.log('\n###',slug,'\n',JSON.stringify(x,null,1));}
+await b.close();})();

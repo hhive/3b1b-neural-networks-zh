@@ -1,0 +1,2 @@
+const fs=require('fs'); const s=fs.readFileSync('3b1b-neural-networks-zh/source/raw/NeuralNetwork-KdWVqtW_.js','utf8');
+for(const pat of ['weights','biases','fetch','atob','base64','Float32','model','json','const w','new Array','784','13002','16,','digit']){let idx=0,c=0; while((idx=s.indexOf(pat,idx))>=0&&c<4){console.log('\n###',pat,idx, s.slice(Math.max(0,idx-120),idx+240)); idx+=pat.length;c++;} console.log('count',pat,(s.match(new RegExp(pat.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g'))||[]).length);}
